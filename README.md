@@ -33,4 +33,4 @@ STYLE ROOM — учебный проект интернет-магазина о�
 ФИО: Арсаева Валерия Петровна
 Группа: ИСТ-37.
 ## Ссылка на сайт
-авпвп
+https://leraarsaeva7-crypto.github.io/leraarsaeva7-crypto.8-lab.github.io/
