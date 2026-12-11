@@ -1,0 +1,287 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #252525;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    letter-spacing: 2px;
+    color: #222 !important;
+}
+
+.nav-link {
+    color: #333 !important;
+    margin: 0 7px;
+}
+
+.nav-link:hover {
+    color: #a47755 !important;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.nav-icons a {
+    color: #222;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.cart-count {
+    position: absolute;
+    top: -7px;
+    right: -10px;
+    background: #b47b55;
+    color: white;
+    font-size: 10px;
+    border-radius: 50%;
+    padding: 2px 6px;
+}
+
+/* Баннер */
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.55), rgba(0,0,0,.05)),
+        url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85")
+        center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    padding: 65px 0;
+}
+
+.hero-label {
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-weight: 700;
+}
+
+/* Категории */
+
+.category-card {
+    display: block;
+    text-decoration: none;
+    color: #222;
+    text-align: center;
+}
+
+.category-image {
+    height: 190px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.category-card:hover .category-image {
+    transform: scale(1.03);
+}
+
+.category-card h5 {
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+.category-women {
+    background-image: url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80");
+}
+
+.category-shoes {
+    background-image: url("https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80");
+}
+
+.category-accessories {
+    background-image: url("https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80");
+}
+
+.category-new {
+    background-image: url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=600&q=80");
+}
+
+/* Фильтры */
+
+.filter-box {
+    border: 1px solid #e5e5e5;
+    padding: 22px;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.filter-box h6 {
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.form-check {
+    margin-bottom: 7px;
+}
+
+.form-range {
+    accent-color: #a47755;
+}
+
+.sort-select {
+    max-width: 220px;
+}
+
+/* Карточки товаров */
+
+.product-card {
+    height: 100%;
+    border: 1px solid #eeeeee;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: .3s;
+    background: white;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .09);
+}
+
+.product-image-wrap {
+    position: relative;
+    overflow: hidden;
+}
+
+.product-image {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+    transition: .4s;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.04);
+}
+
+.product-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #b47b55;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 3px;
+}
+
+.product-info {
+    padding: 16px;
+}
+
+.product-info h5 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.old-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 14px;
+    margin-left: 7px;
+}
+
+.product-sizes {
+    color: #777;
+    font-size: 13px;
+    margin: 9px 0;
+}
+
+.product-buttons {
+    display: flex;
+    gap: 7px;
+}
+
+.product-buttons button {
+    font-size: 13px;
+}
+
+.btn-dark {
+    background-color: #292929;
+}
+
+.btn-dark:hover {
+    background-color: #a47755;
+    border-color: #a47755;
+}
+
+/* Подвал */
+
+.footer {
+    background: #242424;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer h4 {
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+/* Мобильная версия */
+
+@media (max-width: 767px) {
+    .hero {
+        min-height: 380px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 45px 10px;
+    }
+
+    .category-image {
+        height: 140px;
+    }
+
+    .product-image {
+        height: 230px;
+    }
+
+    .filter-box {
+        margin-bottom: 15px;
+    }
+
+    .nav-icons {
+        padding: 12px 0;
+    }
+}
